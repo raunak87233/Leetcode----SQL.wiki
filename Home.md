@@ -27,3 +27,10 @@ For readers seeking further information on mastectomy, health insurance coverage
 
 **Insurance Providers**: Contact insurance companies directly to inquire about specific coverage options, pre-authorization requirements, and appeals processes related to mastectomy surgery.
 
+**Expense Details**: Range of Cost of Procedure : INR 1L - 3L
+Average Cost : INR 2L
+
+For More Information Contact Plan Cover at assist@plancover.com
+video URL :https://youtu.be/WUoqsBxgXWI, https://youtu.be/sqYzPbGBCOI
+
+
